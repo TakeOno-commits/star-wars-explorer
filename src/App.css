@@ -1,0 +1,27 @@
+.card {
+    margin-bottom: 20px;
+    background-color: #1c2233;
+    color: #ffffff;
+    padding: 0;
+    overflow: hidden;
+
+}
+
+.row {
+    column-gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .card {
+        width: calc(25% - 15px);
+    }
+}
+
+.card-title {
+    color: #ffe81f;
+}
+
+.card-img-top {
+    height: 320px;
+    object-position: center;
+}
